@@ -34,15 +34,35 @@ Import `postman/skyline-weather.postman_collection.json`. The two requests demon
 
 ## Screenshots
 
-| Output | What it shows |
-| --- | --- |
-| Toronto overview | The default city, current weather, day's range and hourly forecast |
-| City search | The updated weather for London after using the search |
-| Weather highlights and forecast | The weather measurements and seven-day temperatures |
-| Postman geocoding | A successful city search, including location coordinates |
-| Postman forecast | A successful forecast with current, hourly and daily objects |
+### Toronto overview
 
-<!-- Add the captured lab evidence from docs/screenshots here. -->
+The default dashboard shows current weather, the day's range, sunrise and sunset, and the next eight hours.
+
+![Toronto overview with current weather, daylight and the hourly forecast](docs/screenshots/01-toronto.png)
+
+### City search and Fahrenheit
+
+London, Ontario is selected and the dashboard displays Fahrenheit.
+
+![London, Ontario weather after changing cities and selecting Fahrenheit](docs/screenshots/02-london-search.png)
+
+### Weather highlights and forecast
+
+The lower dashboard shows detailed weather measurements and the seven-day forecast.
+
+![Weather highlights and the seven-day forecast for London, Ontario](docs/screenshots/03-weather-details.png)
+
+### Postman geocoding
+
+The search returned HTTP 200 and geographic fields. The first result shown is London, United Kingdom.
+
+![Postman geocoding response with HTTP 200, London, and its latitude and longitude](docs/screenshots/04-postman-geocoding.png)
+
+### Postman forecast
+
+The Toronto forecast returned HTTP 200 with current, hourly and daily weather data.
+
+![Postman Toronto forecast response with HTTP 200 and the current, hourly and daily fields](docs/screenshots/05-postman-forecast.png)
 
 ## Credits
 
